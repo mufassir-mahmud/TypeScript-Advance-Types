@@ -45,6 +45,6 @@ const student2 = {
     role: 'instructor'
 }
 
-const add1 = addStudentToCourse(student1)
-const add2 = addStudentToCourse(student2)
-console.log(add1,add2);
+// const add1 = addStudentToCourse(student1)
+// const add2 = addStudentToCourse(student2)
+// console.log(add1,add2);
